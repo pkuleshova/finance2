@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+    color: #222;
+}
+header, footer { background: #eeeeee; padding: 12px; }
+header p { font-size: 22px; margin: 0; }
+nav { display: flex; flex-wrap: wrap; border-bottom: 1px solid #ccc; }
+nav a { padding: 12px; text-decoration: none; }
+nav a.active { background: #dce8f4; font-weight: bold; }
+a { color: #225b91; overflow-wrap: anywhere; }
+main { padding: 15px 0; }
+h1 { font-size: 26px; }
+h2 { font-size: 20px; }
+.jump a { margin-right: 12px; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.card { border: 1px solid #ccc; padding: 12px; min-width: 0; }
+.symbol { font-size: 28px; margin: 0; }
+.people { grid-template-columns: repeat(3, 1fr); }
+.people img { width: 100%; max-width: 180px; height: 210px; object-fit: cover; }
+.chart { width: 100%; max-width: 380px; }
+input, button { font: inherit; max-width: 100%; }
+@media (max-width: 800px) {
+    .cards, .people { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+    nav { flex-direction: column; }
+    .cards, .people { grid-template-columns: 1fr; }
+}

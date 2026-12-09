@@ -1,0 +1,47 @@
+{
+    "name": "Экономика и статистика",
+    "description": "Я учусь на факультете экономических наук НИУ ВШЭ. На программе изучают экономику, математику, статистику и анализ данных. Обучение длится четыре года. Эти знания помогают анализировать экономические показатели и строить прогнозы.",
+    "url": "https://www.hse.ru/ba/stat/",
+    "people": [
+        {
+            "role": "Студент",
+            "name": "Кулешова Полина Игоревна",
+            "email": "pikuleshova@edu.hse.ru",
+            "photo": "polina.jpg",
+            "links": [
+                {
+                    "text": "КР1",
+                    "url": "https://github.com/pkuleshova/finance"
+                },
+                {
+                    "text": "КР2",
+                    "url": "index.html"
+                }
+            ]
+        },
+        {
+            "role": "Академический руководитель",
+            "name": "Сиротин Вячеслав Павлович",
+            "email": "vsirotin@hse.ru",
+            "photo": "sirotin.jpg",
+            "links": [
+                {
+                    "text": "Страница на сайте ВШЭ",
+                    "url": "https://www.hse.ru/staff/sirotin"
+                }
+            ]
+        },
+        {
+            "role": "Менеджер программы",
+            "name": "Чинкова Елена Васильевна",
+            "email": "echinkova@hse.ru",
+            "photo": "chinkova.jpg",
+            "links": [
+                {
+                    "text": "Страница на сайте ВШЭ",
+                    "url": "https://www.hse.ru/org/persons/205764/"
+                }
+            ]
+        }
+    ]
+}

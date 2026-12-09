@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Российский рубль",
+        "code": "RUB",
+        "symbol": "₽",
+        "country": "Россия"
+    },
+    {
+        "name": "Доллар США",
+        "code": "USD",
+        "symbol": "$",
+        "country": "США"
+    },
+    {
+        "name": "Евро",
+        "code": "EUR",
+        "symbol": "€",
+        "country": "Страны еврозоны"
+    },
+    {
+        "name": "Китайский юань",
+        "code": "CNY",
+        "symbol": "¥",
+        "country": "Китай"
+    },
+    {
+        "name": "Японская иена",
+        "code": "JPY",
+        "symbol": "¥",
+        "country": "Япония"
+    },
+    {
+        "name": "Фунт стерлингов",
+        "code": "GBP",
+        "symbol": "£",
+        "country": "Великобритания"
+    },
+    {
+        "name": "Швейцарский франк",
+        "code": "CHF",
+        "symbol": "Fr",
+        "country": "Швейцария"
+    },
+    {
+        "name": "Казахстанский тенге",
+        "code": "KZT",
+        "symbol": "₸",
+        "country": "Казахстан"
+    }
+]

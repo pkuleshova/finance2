@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220">
+<rect width="420" height="220" fill="#f3f5f4"/>
+<g stroke="#bcc9bf" fill="none"><path d="M45 15 V180 H405"/><path d="M45 100 H405 M45 20 H405" stroke-dasharray="4 4"/></g>
+<g fill="#628b73"><rect x="80" y="60" width="65" height="120"/><rect x="180" y="48" width="65" height="132"/><rect x="280" y="72" width="65" height="108"/></g>
+<g font-family="Arial" font-size="13" text-anchor="middle" fill="#26342e"><text x="112" y="52">200</text><text x="212" y="40">220</text><text x="312" y="64">180</text><text x="112" y="200">Пн</text><text x="212" y="200">Вт</text><text x="312" y="200">Ср</text><text x="25" y="183">0</text></g>
+</svg>
